@@ -81,7 +81,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* Product should have a description
+* Product should have a price
+* Product should have a review
+* Product needs to be saved
+* Product needs to be loaded
 
 
 
